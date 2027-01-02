@@ -1,8 +1,8 @@
 class Spoon < Formula
   desc "Lazygit-style Git TUI with a rich commit graph"
   homepage "https://github.com/DanWlker/spoon"
-  url "https://github.com/DanWlker/spoon/archive/refs/tags/v0.65.0.tar.gz"
-  sha256 "3fa000edef0a20784200358d9df721dc58a214e4a900fd778d60b196b36b5565"
+  url "https://github.com/DanWlker/spoon/archive/refs/tags/v0.66.0.tar.gz"
+  sha256 "8344337aceabcbe9de29af1dbf14e6ed514ec0b1cd824cf53c2ef4e9aa5ed28d"
   license "MIT"
   head "https://github.com/DanWlker/spoon.git", branch: "master"
 
